@@ -1,0 +1,183 @@
+{
+  "detectors": {
+    "purpose": "Initialize a new Au-mstr fine-tuning run from ICDAR-trained YOLO weights",
+    "source_classes": [
+      "Arabic",
+      "Bangla",
+      "Chinese",
+      "Japanese",
+      "Korean",
+      "Latin",
+      "Symbols"
+    ],
+    "source_training_epochs": 25,
+    "models": [
+      {
+        "key": "yolov8",
+        "variant": "yolov8m",
+        "file": "models/yolov8m_icdar_best.pt",
+        "sha256": "c2939576d1c8b2561cc76a17316d1c0d9ec1be27e4e9f32dbfc008870936db78",
+        "bytes": 52011410
+      },
+      {
+        "key": "yolov9",
+        "variant": "yolov9c",
+        "file": "models/yolov9c_icdar_best.pt",
+        "sha256": "4ef0638155c3b97eee76731f3de7985322ff12daece5fa9e62ba23d21ed0997d",
+        "bytes": 51578060
+      },
+      {
+        "key": "yolov10",
+        "variant": "yolov10n",
+        "file": "models/yolov10n_icdar_best.pt",
+        "sha256": "c4b9258cc99a9f050d80c0ada997e72907498d7848322212bd07132e544552db",
+        "bytes": 5731450
+      },
+      {
+        "key": "yolov11",
+        "variant": "yolo11n",
+        "file": "models/yolo11n_icdar_best.pt",
+        "sha256": "8a6c41ba2d98bd71a564576e02dd26d5b8327d147395360bf71a8baa3354e3d7",
+        "bytes": 5450522
+      }
+    ]
+  },
+  "recognizers": [
+    {
+      "engine": "paddle_vl15",
+      "identity": {
+        "model_id": "PaddlePaddle/PaddleOCR-VL-1.5",
+        "revision": "2a4195faa5e7914c12f2fc601d72c81caf8d2da5",
+        "source_manifest_files": 11
+      },
+      "selected": [
+        {
+          "branch": "paddle_vl15",
+          "checkpoint": "models/ocr/ocr_finetuned/paddle_vl15/paddle_vl15/best.pt",
+          "sha256": "1de61ca11a697c784b38b3f54c698ebb00253164fd2ff7ee0bfc45372c15e1dc",
+          "trial": {
+            "lr": 5e-05,
+            "rank": 16
+          },
+          "original_training_assets": "ec963223a6e02593e672687bc8e84fb4511703436aee0d3ca89ebe510d64b854"
+        }
+      ]
+    },
+    {
+      "engine": "paddle_vl16",
+      "identity": {
+        "model_id": "PaddlePaddle/PaddleOCR-VL-1.6",
+        "revision": "c5630abae1d940eafe0697512a0325494b02ab42",
+        "source_manifest_files": 11
+      },
+      "selected": [
+        {
+          "branch": "paddle_vl16",
+          "checkpoint": "models/ocr/ocr_finetuned/paddle_vl16/paddle_vl16/best.pt",
+          "sha256": "badca54237b1b9070f70a6973d6a873f5501e86d78f94a0f69ded49958bdea06",
+          "trial": {
+            "lr": 5e-05,
+            "rank": 16
+          },
+          "original_training_assets": "7213c58b137038dcac7236d9fa4ec4ca4843741e547db6da7099ae2c67f772ed"
+        }
+      ]
+    },
+    {
+      "engine": "qwen25",
+      "identity": {
+        "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+        "source_manifest_files": 11
+      },
+      "selected": [
+        {
+          "branch": "qwen25",
+          "checkpoint": "models/ocr/ocr_finetuned/qwen25/qwen25/best.pt",
+          "sha256": "7e150c896476d3c170f464f3ef817eeb26a3fff23bb09476fb104bc709f03c31",
+          "trial": {
+            "lr": 5e-05,
+            "rank": 16
+          },
+          "original_training_assets": "25abeb004b73dc27ced844b18fada505968de8ec4b51c7dd1a5f0c291921ec9b"
+        }
+      ]
+    },
+    {
+      "engine": "surya",
+      "identity": {
+        "model_id": "surya",
+        "revision": "2025_09_23",
+        "source_manifest_files": 13
+      },
+      "selected": [
+        {
+          "branch": "surya",
+          "checkpoint": "models/ocr/ocr_finetuned/surya/surya/best.pt",
+          "sha256": "6c4207fa874b0f6f73ebf3ea63c5e874edfae2841d16cc00b9d16b6f0284b8e3",
+          "trial": {
+            "lr": 5e-05,
+            "rank": 32
+          },
+          "original_training_assets": "00da285400eb39f4379a77573057cfb9a39df9669a4503e372ed1755993be360"
+        }
+      ]
+    },
+    {
+      "engine": "ppocrv5",
+      "identity": {
+        "model_id": "PP-OCRv5 native CTC readers",
+        "source_revision": "dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf",
+        "weights_and_vocab_provenance": "paddle_assets/download_manifest.json",
+        "branches": [
+          "arabic_PP-OCRv5_mobile_rec",
+          "PP-OCRv5_server_rec",
+          "korean_PP-OCRv5_mobile_rec",
+          "latin_PP-OCRv5_mobile_rec"
+        ]
+      },
+      "selected": [
+        {
+          "branch": "arabic_PP-OCRv5_mobile_rec",
+          "checkpoint": "models/ocr/ocr_finetuned/ppocrv5/arabic_PP-OCRv5_mobile_rec/best.pt",
+          "sha256": "138777df652a3777416b4a119f70e12ea15a71091f912765bd06003491acc8d5",
+          "trial": {
+            "lr": 0.0005,
+            "rank": 0
+          },
+          "original_training_assets": "ae52feae90a67f7a7d0853318746b8b30436d1adb8bd10feeaed602b9fd53265"
+        },
+        {
+          "branch": "PP-OCRv5_server_rec",
+          "checkpoint": "models/ocr/ocr_finetuned/ppocrv5/PP-OCRv5_server_rec/best.pt",
+          "sha256": "ab69ed72f946aed19b20dce7b086e1a74759f7506462a8abf2b9fb1ef907568c",
+          "trial": {
+            "lr": 0.0001,
+            "rank": 0
+          },
+          "original_training_assets": "b525c34469c16715cc92730d7768cdf52f055dc30587c43d1e389dc4f729eb38"
+        },
+        {
+          "branch": "korean_PP-OCRv5_mobile_rec",
+          "checkpoint": "models/ocr/ocr_finetuned/ppocrv5/korean_PP-OCRv5_mobile_rec/best.pt",
+          "sha256": "0d99f5ab75ba298f268ec2afb7f3f68c5bacfb843f082bdfb4c296eabc0b64fa",
+          "trial": {
+            "lr": 0.0005,
+            "rank": 0
+          },
+          "original_training_assets": "09f58b521fca5fc4d7f240172e2600dfb1c2a3214f9dbcd20fe7186c4415798b"
+        },
+        {
+          "branch": "latin_PP-OCRv5_mobile_rec",
+          "checkpoint": "models/ocr/ocr_finetuned/ppocrv5/latin_PP-OCRv5_mobile_rec/best.pt",
+          "sha256": "adef08a843e29c5540710537d6081d1ee8b2d2ef3df9a1bf2a97df427f204824",
+          "trial": {
+            "lr": 0.0005,
+            "rank": 0
+          },
+          "original_training_assets": "d4c9636bae2b7c252abcf1b7b10cefe0e63d393ef2828a077bde2b8f198b7163"
+        }
+      ]
+    }
+  ]
+}

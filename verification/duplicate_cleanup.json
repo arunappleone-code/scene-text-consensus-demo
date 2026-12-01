@@ -1,0 +1,399 @@
+{
+  "authorized_scope": "User requested deletion of duplicate folders under HPCLAB",
+  "delete_roots": [
+    "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base",
+    "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned"
+  ],
+  "retain_root": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE",
+  "duplicate_files": [
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\added_tokens.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\added_tokens.json",
+      "bytes": 25381,
+      "sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "mtime_ns": 1791447898653515400
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\chat_template.jinja",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\chat_template.jinja",
+      "bytes": 1474,
+      "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "mtime_ns": 1791447899165771000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\config.json",
+      "bytes": 2059,
+      "sha256": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+      "mtime_ns": 1791447899487275500
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\generation_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\generation_config.json",
+      "bytes": 133,
+      "sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "mtime_ns": 1791447899765814500
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\model.safetensors",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\model.safetensors",
+      "bytes": 1917255968,
+      "sha256": "d557c9d8997ae57ed3b1b33bdf347be878cc335687f32ca105341c16973f8958",
+      "mtime_ns": 1791448272429146900
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\preprocessor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\preprocessor_config.json",
+      "bytes": 641,
+      "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "mtime_ns": 1791448275326452600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\processor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\processor_config.json",
+      "bytes": 137,
+      "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "mtime_ns": 1791448275675201700
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\special_tokens_map.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\special_tokens_map.json",
+      "bytes": 1151,
+      "sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "mtime_ns": 1791448275977553800
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\tokenizer.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\tokenizer.json",
+      "bytes": 11189060,
+      "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "mtime_ns": 1791448280249858800
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\tokenizer.model",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\tokenizer.model",
+      "bytes": 1614363,
+      "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "mtime_ns": 1791448281879278300
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl15\\tokenizer_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl15\\tokenizer_config.json",
+      "bytes": 186947,
+      "sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+      "mtime_ns": 1791448282160063000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\added_tokens.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\added_tokens.json",
+      "bytes": 25381,
+      "sha256": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "mtime_ns": 1791447196298787300
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\chat_template.jinja",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\chat_template.jinja",
+      "bytes": 1474,
+      "sha256": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "mtime_ns": 1791447196761400700
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\config.json",
+      "bytes": 2059,
+      "sha256": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+      "mtime_ns": 1791447197073544200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\generation_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\generation_config.json",
+      "bytes": 133,
+      "sha256": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "mtime_ns": 1791447197357471600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\model.safetensors",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\model.safetensors",
+      "bytes": 1917255968,
+      "sha256": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+      "mtime_ns": 1791447889598698000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\preprocessor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\preprocessor_config.json",
+      "bytes": 641,
+      "sha256": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "mtime_ns": 1791447891798325000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\processor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\processor_config.json",
+      "bytes": 137,
+      "sha256": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "mtime_ns": 1791447892131838400
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\special_tokens_map.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\special_tokens_map.json",
+      "bytes": 1151,
+      "sha256": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "mtime_ns": 1791447892398576100
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\tokenizer.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\tokenizer.json",
+      "bytes": 11189060,
+      "sha256": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "mtime_ns": 1791447896158319200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\tokenizer.model",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\tokenizer.model",
+      "bytes": 1614363,
+      "sha256": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "mtime_ns": 1791447897809841600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\paddle_vl16\\tokenizer_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\paddle_vl16\\tokenizer_config.json",
+      "bytes": 186947,
+      "sha256": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5",
+      "mtime_ns": 1791447898093400800
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\chat_template.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\chat_template.json",
+      "bytes": 1050,
+      "sha256": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "mtime_ns": 1791448282760898700
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\config.json",
+      "bytes": 1373,
+      "sha256": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+      "mtime_ns": 1791448283043830600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\generation_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\generation_config.json",
+      "bytes": 216,
+      "sha256": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9",
+      "mtime_ns": 1791448283365897200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\merges.txt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "mtime_ns": 1791448283759346700
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\model-00001-of-00002.safetensors",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\model-00001-of-00002.safetensors",
+      "bytes": 3982649232,
+      "sha256": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+      "mtime_ns": 1791449240454530200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\model-00002-of-00002.safetensors",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\model-00002-of-00002.safetensors",
+      "bytes": 3526688744,
+      "sha256": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+      "mtime_ns": 1791449959745363500
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\model.safetensors.index.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\model.safetensors.index.json",
+      "bytes": 65448,
+      "sha256": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768",
+      "mtime_ns": 1791449965024680400
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\preprocessor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\preprocessor_config.json",
+      "bytes": 350,
+      "sha256": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "mtime_ns": 1791449965344178000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\tokenizer.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\tokenizer.json",
+      "bytes": 7031645,
+      "sha256": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "mtime_ns": 1791449965657430000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\tokenizer_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\tokenizer_config.json",
+      "bytes": 5702,
+      "sha256": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "mtime_ns": 1791449965942218200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\qwen25\\vocab.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\qwen25\\vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "mtime_ns": 1791449966243012600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\.gitattributes",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\.gitattributes",
+      "bytes": 1519,
+      "sha256": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "mtime_ns": 1791448398462903500
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\config.json",
+      "bytes": 51403,
+      "sha256": "71f612967b4c51fe9d1ec74c2f51639070ce3db7a73f9c1274360f1400021db6",
+      "mtime_ns": 1791448404896525600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\manifest.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\manifest.json",
+      "bytes": 262,
+      "sha256": "7f683384c9d18cd4b12ad52bfd05fea1c9e7814caa35a2f181a7d1c0ce793721",
+      "mtime_ns": 1791449390687745600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\model.safetensors",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\model.safetensors",
+      "bytes": 1438882494,
+      "sha256": "dd07d624d42dc1b2f6bd871777c088052635294e1637805304300bc4ec8fb3ed",
+      "mtime_ns": 1791449387796519600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\preprocessor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\preprocessor_config.json",
+      "bytes": 419,
+      "sha256": "d164ad496629e84733225af0d7af0a71e3f0ceecfcceb7e0fd4da960c45caef9",
+      "mtime_ns": 1791448404796846400
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\processor_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\processor_config.json",
+      "bytes": 411,
+      "sha256": "fba86e949c27a2c02ad8c65ccd321f5d2bc2f1c451e98582debd1c2ca14c497c",
+      "mtime_ns": 1791448405280792600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\README.md",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\README.md",
+      "bytes": 5174,
+      "sha256": "0336368f8274a5ed09f54cee8d56a851ecee96026d9f391a6735762c16608a60",
+      "mtime_ns": 1791448399762437400
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\specials.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\specials.json",
+      "bytes": 20116,
+      "sha256": "ca52649007ff824a61a99da32d5a237f8883807a398c870bf33dc4bf96e51b43",
+      "mtime_ns": 1791448404063348300
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\specials_dict.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\specials_dict.json",
+      "bytes": 44510,
+      "sha256": "e9ef2acbf88b3998a2e4bebc1672e7f10f4ef4dfca74863ce02fac994b3e0936",
+      "mtime_ns": 1791448400514495300
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\special_tokens_map.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\special_tokens_map.json",
+      "bytes": 278,
+      "sha256": "d3399c9cc75ffa4513f4c055673a35bbbc0317218e3c4cd25a3578944d6dbc75",
+      "mtime_ns": 1791448402050497000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\tokenizer_config.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\tokenizer_config.json",
+      "bytes": 694,
+      "sha256": "96af51d686a557f221d9553ecdfd7c89572a923b433fff90a1604adebf46cbaf",
+      "mtime_ns": 1791448404420269600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\training_args.bin",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\training_args.bin",
+      "bytes": 7633,
+      "sha256": "e72b841abbff68eaf26ecde03b48678ef52085b5d75542d3818391f8cac43be0",
+      "mtime_ns": 1791448401671133600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base\\surya\\vocab_math.json",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_base\\surya\\vocab_math.json",
+      "bytes": 20574,
+      "sha256": "963a928f2385cea48e29461af980dee3d319d30365088282635a6846aba9861b",
+      "mtime_ns": 1791448403663713100
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\surya\\surya\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\surya\\surya\\best.pt",
+      "bytes": 125931901,
+      "sha256": "6c4207fa874b0f6f73ebf3ea63c5e874edfae2841d16cc00b9d16b6f0284b8e3",
+      "mtime_ns": 1792059250857257200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\qwen25\\qwen25\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\qwen25\\qwen25\\best.pt",
+      "bytes": 249022845,
+      "sha256": "7e150c896476d3c170f464f3ef817eeb26a3fff23bb09476fb104bc709f03c31",
+      "mtime_ns": 1791983315902973700
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\ppocrv5\\arabic_PP-OCRv5_mobile_rec\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\ppocrv5\\arabic_PP-OCRv5_mobile_rec\\best.pt",
+      "bytes": 76458906,
+      "sha256": "138777df652a3777416b4a119f70e12ea15a71091f912765bd06003491acc8d5",
+      "mtime_ns": 1791520700172873600
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\ppocrv5\\korean_PP-OCRv5_mobile_rec\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\ppocrv5\\korean_PP-OCRv5_mobile_rec\\best.pt",
+      "bytes": 127118484,
+      "sha256": "0d99f5ab75ba298f268ec2afb7f3f68c5bacfb843f082bdfb4c296eabc0b64fa",
+      "mtime_ns": 1791521621889475100
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\ppocrv5\\latin_PP-OCRv5_mobile_rec\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\ppocrv5\\latin_PP-OCRv5_mobile_rec\\best.pt",
+      "bytes": 76861578,
+      "sha256": "adef08a843e29c5540710537d6081d1ee8b2d2ef3df9a1bf2a97df427f204824",
+      "mtime_ns": 1791527983123880000
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\ppocrv5\\PP-OCRv5_server_rec\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\ppocrv5\\PP-OCRv5_server_rec\\best.pt",
+      "bytes": 274535597,
+      "sha256": "ab69ed72f946aed19b20dce7b086e1a74759f7506462a8abf2b9fb1ef907568c",
+      "mtime_ns": 1791521001749905200
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\paddle_vl16\\paddle_vl16\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\paddle_vl16\\paddle_vl16\\best.pt",
+      "bytes": 89045437,
+      "sha256": "badca54237b1b9070f70a6973d6a873f5501e86d78f94a0f69ded49958bdea06",
+      "mtime_ns": 1791790420599297300
+    },
+    {
+      "delete": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned\\paddle_vl15\\paddle_vl15\\best.pt",
+      "retain": "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer_COMPLETE\\ocr_finetuned\\paddle_vl15\\paddle_vl15\\best.pt",
+      "bytes": 89045629,
+      "sha256": "1de61ca11a697c784b38b3f54c698ebb00253164fd2ff7ee0bfc45372c15e1dc",
+      "mtime_ns": 1791664372281069400
+    }
+  ],
+  "errors": [],
+  "verified_bytes": 13928502924,
+  "elapsed_seconds": 16.18966269493103,
+  "deleted": false,
+  "deleted_by_automation": false,
+  "user_confirmed_manual_cleanup": true,
+  "duplicate_roots_now_absent": {
+    "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_base": true,
+    "C:\\Users\\HPCLAB\\Documents\\Au_mstr_All_Models_Transfer\\ocr_finetuned": true
+  },
+  "automation_rejection": "Deletion blocked by policy; user subsequently confirmed manual cleanup."
+}

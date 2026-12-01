@@ -1,0 +1,26 @@
+{
+  "yolo_root": "models/yolo",
+  "ocr_root": "models/ocr",
+  "jobs_root": "runtime/jobs",
+  "device": "cpu",
+  "detector_python": "environments/runtimes/torch/bin/python",
+  "ocr_pythons": {
+    "ppocrv5": "environments/runtimes/paddle/bin/python",
+    "paddle_vl15": "environments/runtimes/paddle/bin/python",
+    "paddle_vl16": "environments/runtimes/paddle/bin/python",
+    "qwen25": "environments/runtimes/torch/bin/python",
+    "surya": "environments/runtimes/torch/bin/python"
+  },
+  "allowed_origins": ["*"],
+  "default_engine": "ppocrv5",
+  "confidence": 0.25,
+  "iou": 0.7,
+  "image_size": 640,
+  "max_det": 1000,
+  "ocr_crop_mode": "paper_grayscale",
+  "stage_timeout_seconds": 7200,
+  "queue_size": 4,
+  "max_upload_bytes": 20971520,
+  "max_image_pixels": 12000000,
+  "minimum_free_bytes": 1073741824
+}

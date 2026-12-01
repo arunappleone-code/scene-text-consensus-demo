@@ -1,0 +1,72 @@
+{
+  "PaddlePaddle/PaddleOCR-VL-1.5": {
+    "revision": "2a4195faa5e7914c12f2fc601d72c81caf8d2da5",
+    "directory": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\ocr_candidate_models\\PaddleOCR-VL-1.5",
+    "files": {
+      "added_tokens.json": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "chat_template.jinja": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "config.json": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+      "generation_config.json": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "model.safetensors": "d557c9d8997ae57ed3b1b33bdf347be878cc335687f32ca105341c16973f8958",
+      "preprocessor_config.json": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "processor_config.json": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "special_tokens_map.json": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "tokenizer.json": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "tokenizer.model": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "tokenizer_config.json": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5"
+    }
+  },
+  "PaddlePaddle/PaddleOCR-VL-1.6": {
+    "revision": "c5630abae1d940eafe0697512a0325494b02ab42",
+    "directory": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\ocr_candidate_models\\PaddleOCR-VL-1.6",
+    "files": {
+      "added_tokens.json": "f59f889088e0fe21c523e7cf121bb6dca3b0bb148cb7159fbb4572c74dfc5644",
+      "chat_template.jinja": "2f27812dab7f333e471884e0c803d807f11953d5453140dfb1aaba234f872bc8",
+      "config.json": "ce7f4565f8b1db78532ad5d1b9ebe55c2139d49bd4cb04778b580a08a598f171",
+      "generation_config.json": "a6701d78ab3b4d972307cdec3b69d4c13f46e0d5140514f50ab7d84259324b94",
+      "model.safetensors": "85a479d506a11e724e7285d395c551be69f41dbc16b6342d3cacfb189aed71db",
+      "preprocessor_config.json": "111872ab1e8bb7fd040ac5087bfced7ab8f011f02139b088cba294964c3b1d0e",
+      "processor_config.json": "1568858960a9760c54431dae693a6152e601ff55cdf6d2eab97a4a99958faea0",
+      "special_tokens_map.json": "d3a125c03103deb2acaf7730791bdbbf196f620e5a2213b664511ff9b4b25bab",
+      "tokenizer.json": "c8a215a59183d0d0781adc33bacd3ce6162716f7fd568fb30234a74d69803a7d",
+      "tokenizer.model": "34ef7db83df785924fb83d7b887b6e822a031c56e15cff40aaf9b982988180df",
+      "tokenizer_config.json": "1f979337347cc0cb72a6282d8a23ed183539aa81a87a906f022aee2bab83c7c5"
+    }
+  },
+  "Qwen/Qwen2.5-VL-3B-Instruct": {
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "directory": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\ocr_candidate_models\\Qwen2.5-VL-3B-Instruct",
+    "files": {
+      "chat_template.json": "ad60d90252ed0b0705ba14e2d0ad0fec0beac1ea955642b54059b36052d8bc96",
+      "config.json": "7ed3eed5be6924cc800e8a5e53fc405c1aab1aaf36bad65c33403b36c56827f5",
+      "generation_config.json": "533f191cc257b7de37a4fccd0a7a1706d75e1aa660f93efaa54e5a2a9f9aace9",
+      "merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "model-00001-of-00002.safetensors": "41a8895c164b4d32bae6b302f4603fcbc1797f32dafa45c7e9bcda23c6755df8",
+      "model-00002-of-00002.safetensors": "365531ff8752420e89dee707b79d021fb2d6e25abafe486f080555a4fe6972e4",
+      "model.safetensors.index.json": "c7dd78a4c6bea60b51332f1baf37b8f8124ecab2c35395a29a29825bf2619768",
+      "preprocessor_config.json": "f2058c716eef96ccaed1cc1e2d0c08306b62586d535b28d9d08e691b2fab7ca0",
+      "tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "tokenizer_config.json": "4abd3520120e266da84c0864fee064d1fb10806f02225911a47253dd38dc5f56",
+      "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  },
+  "surya": {
+    "directory": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\ocr_candidate_models\\surya_2025_09_23",
+    "files": {
+      ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+      "config.json": "71f612967b4c51fe9d1ec74c2f51639070ce3db7a73f9c1274360f1400021db6",
+      "manifest.json": "7f683384c9d18cd4b12ad52bfd05fea1c9e7814caa35a2f181a7d1c0ce793721",
+      "model.safetensors": "dd07d624d42dc1b2f6bd871777c088052635294e1637805304300bc4ec8fb3ed",
+      "preprocessor_config.json": "d164ad496629e84733225af0d7af0a71e3f0ceecfcceb7e0fd4da960c45caef9",
+      "processor_config.json": "fba86e949c27a2c02ad8c65ccd321f5d2bc2f1c451e98582debd1c2ca14c497c",
+      "README.md": "0336368f8274a5ed09f54cee8d56a851ecee96026d9f391a6735762c16608a60",
+      "specials.json": "ca52649007ff824a61a99da32d5a237f8883807a398c870bf33dc4bf96e51b43",
+      "specials_dict.json": "e9ef2acbf88b3998a2e4bebc1672e7f10f4ef4dfca74863ce02fac994b3e0936",
+      "special_tokens_map.json": "d3399c9cc75ffa4513f4c055673a35bbbc0317218e3c4cd25a3578944d6dbc75",
+      "tokenizer_config.json": "96af51d686a557f221d9553ecdfd7c89572a923b433fff90a1604adebf46cbaf",
+      "training_args.bin": "e72b841abbff68eaf26ecde03b48678ef52085b5d75542d3818391f8cac43be0",
+      "vocab_math.json": "963a928f2385cea48e29461af980dee3d319d30365088282635a6846aba9861b"
+    },
+    "revision": "2025_09_23"
+  }
+}

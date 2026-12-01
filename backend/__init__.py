@@ -1,0 +1,1 @@
+"""Research scene-text backend."""

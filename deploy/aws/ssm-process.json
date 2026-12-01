@@ -1,0 +1,6 @@
+{
+  "commands": [
+    "ps -eo pid,etime,cmd | grep -E 'pip|dnf|python3.12' | grep -v grep || true",
+    "df -h /opt/scenetext"
+  ]
+}

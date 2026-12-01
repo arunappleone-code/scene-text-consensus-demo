@@ -1,0 +1,47 @@
+{
+  "status": "complete",
+  "assets": {
+    "required": 2625,
+    "all_hashes_verified": true,
+    "missing": []
+  },
+  "ocr_offline_checks": {
+    "passed": 16,
+    "total": 16,
+    "all_passed": true
+  },
+  "backend": "Four-detector pixel voting, OCR cache recovery and authenticated API tests passed",
+  "real_api_inference": {
+    "status": "passed",
+    "engine": "qwen25",
+    "version": "fine_tuned",
+    "real_http_controller_and_gpu_workers": true,
+    "models_loaded_from": "C:\\Users\\HPCLAB\\Documents\\Research_App_Backend_Bundle_20261112\\models",
+    "sample": "Synthetic 640x200 original-colour text image; not a dataset accuracy evaluation",
+    "consensus_pixels": {
+      "C1": 9713,
+      "C2": 9345,
+      "C3": 9084,
+      "C4": 8800
+    },
+    "recognized_regions": {
+      "C1": 4,
+      "C2": 4,
+      "C3": 4,
+      "C4": 4
+    },
+    "elapsed_seconds": 31.31016182899475,
+    "download_zip_integrity": "passed",
+    "private_config_in_zip": false
+  },
+  "model_location": "All checkpoint/base/config assets loaded from this bundle",
+  "environments": "Smoke checks used existing isolated source-PC interpreters. Virtual environments are not copied; destination setup is documented.",
+  "sources_modified_by_export": false,
+  "training_or_finetuning_run": false,
+  "limits": [
+    "Synthetic checks validate functionality, not OCR accuracy.",
+    "Another OS/Python/GPU combination needs its own checks.",
+    "Target-adapted Au-mstr YOLO checkpoints from the other PC are not present locally; this bundle uses exact ICDAR YOLO models."
+  ],
+  "zip": "No second full ZIP created because disk space is limited; copy the complete folder."
+}

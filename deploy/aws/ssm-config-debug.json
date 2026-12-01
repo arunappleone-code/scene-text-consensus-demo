@@ -1,0 +1,6 @@
+{
+  "commands": [
+    "cd /opt/scenetext",
+    "SCENE_TEXT_CONFIG=/opt/scenetext/config/backend.json /opt/scenetext/environments/runtimes/api/bin/python -c 'from backend.common import configuration,ROOT; c=configuration(); print(ROOT); print(c[\"detector_python\"]); print(c[\"ocr_pythons\"][\"ppocrv5\"])'"
+  ]
+}

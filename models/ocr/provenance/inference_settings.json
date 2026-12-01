@@ -1,0 +1,17 @@
+{
+  "project": "C:\\Users\\HPCLAB\\Documents\\yolo_icdar_comparison",
+  "experiment": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n",
+  "output": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\finetune_83_patience2",
+  "seed": 42,
+  "max_epochs": 20,
+  "patience": 2,
+  "search_epochs": 2,
+  "effective_batch": 32,
+  "checkpoint_every_steps": 20,
+  "confidence": 0.25,
+  "max_new_tokens": 128,
+  "max_sequence_tokens": 8192,
+  "paddle_repo": "C:\\Users\\HPCLAB\\Documents\\yolo_icdar_comparison\\ocr_finetune_assets\\PaddleOCR",
+  "paddle_weights": "C:\\Users\\HPCLAB\\Documents\\yolo_icdar_comparison\\ocr_finetune_assets\\paddle_weights",
+  "paddle_vocab": "C:\\Users\\HPCLAB\\Documents\\yolo_icdar_comparison\\ocr_finetune_assets\\vocab"
+}

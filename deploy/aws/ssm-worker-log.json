@@ -1,0 +1,5 @@
+{
+  "commands": [
+    "tail -n 120 /opt/scenetext/runtime/jobs/2ecc2683efd6c7e850ede5052ef845a7/worker.log"
+  ]
+}

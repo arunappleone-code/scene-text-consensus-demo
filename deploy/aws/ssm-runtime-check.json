@@ -1,0 +1,8 @@
+{
+  "commands": [
+    "grep -E 'detector_python|qwen25|ppocrv5|default_engine|device' /opt/scenetext/config/backend.json",
+    "ls -l /opt/scenetext/environments/runtimes/torch/bin/python /opt/scenetext/environments/runtimes/paddle/bin/python",
+    "/opt/scenetext/environments/runtimes/torch/bin/python -c 'import sys; print(sys.executable); import torch; print(torch.__version__)'",
+    "/opt/scenetext/environments/runtimes/paddle/bin/python -c 'import sys; print(sys.executable); import paddle; print(paddle.__version__)'"
+  ]
+}

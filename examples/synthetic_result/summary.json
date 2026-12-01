@@ -1,0 +1,30 @@
+{
+  "width": 640,
+  "height": 200,
+  "confidence_threshold": 0.25,
+  "exact_vote_counts": [
+    118287,
+    368,
+    261,
+    284,
+    8800
+  ],
+  "consensus_pixels": {
+    "C1": 9713,
+    "C2": 9345,
+    "C3": 9084,
+    "C4": 8800
+  },
+  "detection_counts": {
+    "yolov8": 4,
+    "yolov9": 4,
+    "yolov10": 4,
+    "yolov11": 4
+  },
+  "ocr_engine": "qwen25",
+  "ocr_version": "fine_tuned",
+  "crop_mode": "paper_grayscale",
+  "recommended_consensus": "C2",
+  "metrics": null,
+  "metrics_note": "Ground truth was not supplied. Accuracy metrics require reference annotations."
+}

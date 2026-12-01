@@ -1,0 +1,120 @@
+{
+  "results": [
+    {
+      "key": "ppocrv5_0_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_0_pretrained.json",
+      "prediction": "cYTYaowb",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_0_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_0_fine_tuned.json",
+      "prediction": "اداْاْد:",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_2_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_2_pretrained.json",
+      "prediction": "cYaanmaSt",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_2_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_2_fine_tuned.json",
+      "prediction": "",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_4_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_4_pretrained.json",
+      "prediction": "cYannnalw",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_4_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_4_fine_tuned.json",
+      "prediction": "꿔니",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_5_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_5_pretrained.json",
+      "prediction": "cYanmaGntaYlow",
+      "error": null
+    },
+    {
+      "key": "ppocrv5_5_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\ppocrv5_5_fine_tuned.json",
+      "prediction": "K",
+      "error": null
+    },
+    {
+      "key": "paddle_vl15_5_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\paddle_vl15_5_pretrained.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "paddle_vl15_5_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\paddle_vl15_5_fine_tuned.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "paddle_vl16_5_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\paddle_vl16_5_pretrained.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "paddle_vl16_5_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\paddle_vl16_5_fine_tuned.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "qwen25_5_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\qwen25_5_pretrained.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "qwen25_5_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\qwen25_5_fine_tuned.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "surya_5_pretrained",
+      "status": "passed",
+      "result": "verification\\current_ocr\\surya_5_pretrained.json",
+      "prediction": "OCR TEST 123",
+      "error": null
+    },
+    {
+      "key": "surya_5_fine_tuned",
+      "status": "passed",
+      "result": "verification\\current_ocr\\surya_5_fine_tuned.json",
+      "prediction": "OCRTEST123",
+      "error": null
+    }
+  ],
+  "elapsed_seconds": 161.38320112228394,
+  "complete": true,
+  "all_passed": true,
+  "scope": "Actual offline loads and one synthetic crop per exact model/reader and version, from this bundle. Not an accuracy evaluation."
+}

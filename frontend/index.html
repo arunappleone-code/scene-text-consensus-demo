@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>SceneText Consensus</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="mark">SC</div><div><p class="eyebrow">RESEARCH DEMO</p><h1>SceneText Consensus</h1><p class="sub">Four detectors. Pixel-level agreement. Multilingual recognition.</p></div></header>
+    <section class="card intro"><div><h2>Upload one image</h2><p>The image passes through YOLOv8m, YOLOv9c, YOLOv10n and YOLO11n. The app then creates C1–C4 and reads the retained regions.</p></div><div class="legend"><span><i class="dot purple"></i>1</span><span><i class="dot blue"></i>2</span><span><i class="dot green"></i>3</span><span><i class="dot yellow"></i>4</span></div></section>
+    <section class="card upload-card"><label class="drop" id="drop"><input id="image" type="file" accept="image/*"><span class="upload-icon">↑</span><strong id="fileName">Choose an image</strong><small>JPG, PNG or WEBP · up to 20 MB</small></label><div class="controls"><label>OCR engine<select id="engine"><option value="qwen25">Qwen2.5-VL-3B</option><option value="paddle_vl15">PaddleOCR-VL 1.5</option><option value="paddle_vl16">PaddleOCR-VL 1.6</option><option value="surya">Surya 0.17.1</option><option value="ppocrv5">PP-OCRv5</option></select></label><label>Weights<select id="version"><option value="fine_tuned">Fine-tuned</option><option value="pretrained">Pretrained</option></select></label><button id="run" disabled>Analyse image <span>→</span></button></div><p class="hint">The selected OCR model changes recognition only. The four YOLO detectors always run together for consensus.</p></section>
+    <section class="card progress-card hidden" id="progressCard"><div class="progress-head"><strong id="status">Preparing…</strong><span id="eta"></span></div><div class="bar"><span id="bar"></span></div><p id="message">Waiting for the worker</p></section>
+    <section class="results hidden" id="results"><div class="result-head"><div><p class="eyebrow">RESULTS</p><h2 id="resultTitle">Pixel agreement map</h2></div><a id="download" class="download">Download all outputs ↓</a></div><div class="hero-grid"><figure class="card image-card"><figcaption>Agreement colour map</figcaption><img id="agreement" alt="Pixel agreement colour map"></figure><div class="card explanation"><h3>How to read this map</h3><p>Every pixel records how many of the four detectors support it. Stronger agreement is shown with a brighter colour.</p><div class="scale"><div><i class="swatch black"></i><b>0</b><small>No detector</small></div><div><i class="swatch purple"></i><b>1</b><small>One model</small></div><div><i class="swatch blue"></i><b>2</b><small>Two models</small></div><div><i class="swatch green"></i><b>3</b><small>Three models</small></div><div><i class="swatch yellow"></i><b>4</b><small>All models</small></div></div></div></div><div class="tabs" id="tabs"></div><div class="consensus-grid" id="consensus"></div><div class="card text-card"><div class="text-head"><h3>Recognised text</h3><span id="textNote">Region order follows detector grouping.</span></div><pre id="text"></pre></div></section>
+    <p class="footer">Pixel-level detector consensus · confidence threshold 0.25 · Ck means at least k model votes</p>
+  </main><script src="app_fixed.js?v=1"></script>
+</body></html>

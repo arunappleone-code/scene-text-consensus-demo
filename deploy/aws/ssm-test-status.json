@@ -1,0 +1,7 @@
+{
+  "commands": [
+    "TOKEN=$(cat /opt/scenetext/runtime/jobs/.access_token)",
+    "curl -sS -H \"Authorization: Bearer $TOKEN\" http://127.0.0.1:8000/api/jobs/2ecc2683efd6c7e850ede5052ef845a7 > /tmp/scenetext-status.json",
+    "python3.12 -c 'import json; d=json.load(open(\"/tmp/scenetext-status.json\")); print(json.dumps({k:d.get(k) for k in [\"status\",\"error\",\"result_url\",\"text_url\",\"result_json_url\",\"text\",\"files\"]},ensure_ascii=False))'"
+  ]
+}

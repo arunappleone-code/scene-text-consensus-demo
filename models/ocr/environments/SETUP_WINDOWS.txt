@@ -1,0 +1,18 @@
+WINDOWS / RTX 4000 ADA 20 GB
+
+Keep the existing Python 3.12 GPU PyTorch controller working. It may launch separate Python worker executables; its Python version need not match theirs. Do not run the historical full lock into that environment.
+
+Three tested source environments are recorded: ocr_benchmark_venv (VL1.5/VL1.6/Qwen), surya_benchmark_venv, paddle_train_venv. Their JSON and SOURCE_LOCK files record actual Python/package versions; verification/*.json additionally records the framework, CUDA and GPU used in executed load tests. These are source provenance, not a claim that all historical wheels exist for Python 3.12.
+
+Create isolated environments for the three groups. For maximum reproduction, use the recorded source Python version in separate workers while retaining the 3.12 controller. If using 3.12 workers instead, verify wheel availability first and run the packaged smoke tests; that combination has not been verified here. Install compatible GPU PyTorch/Paddle from their official installers before other requirements. Use the destination GPU driver and framework CUDA compatibility, not just the CUDA toolkit installed on the host.
+
+*_WITHOUT_GPU_FRAMEWORK.txt omits torch, torchvision, torchaudio, Paddle, Triton and NVIDIA runtime packages. Review pip's resolution in the isolated environment before installation: transitive dependencies can still request a framework change. Pin the chosen installed framework versions as constraints during installation. Source locks are available for reproducibility; do not blindly upgrade/downgrade a working GPU environment.
+
+Example verification in an activated worker environment:
+python -m pip check
+python -c "import torch; print(torch.__version__,torch.version.cuda,torch.cuda.is_available())"
+For Paddle instead: python -c "import paddle; print(paddle.__version__,paddle.is_compiled_with_cuda())"
+python verify_crop.py --root . --engine paddle_vl15 --version pretrained --class-id 5 --result local_checks/vl15_pretrained.json
+Repeat with fine_tuned. For PP test class IDs 0,4,5,2 (Arabic,Korean,Latin,server reader). For Surya use its own worker. Model downloads are disabled by the verification script; install Python dependencies beforehand. Do not start several large models simultaneously on the 20 GB GPU.
+
+Package setup has been tested only on the source combinations recorded in verification/. The destination Python 3.12 controller itself is not modified by this export.

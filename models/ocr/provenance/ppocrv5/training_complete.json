@@ -1,0 +1,131 @@
+{
+  "selected": {
+    "arabic_PP-OCRv5_mobile_rec": {
+      "trial": {
+        "lr": 0.0005,
+        "rank": 0
+      },
+      "checkpoint": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\finetune_83_patience2\\ppocrv5\\arabic_PP-OCRv5_mobile_rec\\trial_2\\best.pt",
+      "checkpoint_hash": "138777df652a3777416b4a119f70e12ea15a71091f912765bd06003491acc8d5",
+      "score": {
+        "macro_accuracy": 0.14901960784313725,
+        "macro_cer": 0.6063055780113177,
+        "per_class": {
+          "Arabic": {
+            "Regions": 255,
+            "Correct": 38,
+            "Character_Errors": 750,
+            "GT_Characters": 1237,
+            "Word_Errors": 226,
+            "GT_Words": 255,
+            "Word_Accuracy": 0.14901960784313725,
+            "CER": 0.6063055780113177,
+            "WER": 0.8862745098039215
+          }
+        }
+      },
+      "assets": "ae52feae90a67f7a7d0853318746b8b30436d1adb8bd10feeaed602b9fd53265"
+    },
+    "PP-OCRv5_server_rec": {
+      "trial": {
+        "lr": 0.0001,
+        "rank": 0
+      },
+      "checkpoint": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\finetune_83_patience2\\ppocrv5\\PP-OCRv5_server_rec\\trial_1\\best.pt",
+      "checkpoint_hash": "ab69ed72f946aed19b20dce7b086e1a74759f7506462a8abf2b9fb1ef907568c",
+      "score": {
+        "macro_accuracy": 0.03463317911434237,
+        "macro_cer": 0.8851718263749441,
+        "per_class": {
+          "Chinese": {
+            "Regions": 178,
+            "Correct": 5,
+            "Character_Errors": 1038,
+            "GT_Characters": 1190,
+            "Word_Errors": 173,
+            "GT_Words": 178,
+            "Word_Accuracy": 0.028089887640449437,
+            "CER": 0.8722689075630252,
+            "WER": 0.9719101123595506
+          },
+          "Japanese": {
+            "Regions": 170,
+            "Correct": 7,
+            "Character_Errors": 793,
+            "GT_Characters": 883,
+            "Word_Errors": 163,
+            "GT_Words": 170,
+            "Word_Accuracy": 0.041176470588235294,
+            "CER": 0.8980747451868629,
+            "WER": 0.9588235294117647
+          }
+        }
+      },
+      "assets": "b525c34469c16715cc92730d7768cdf52f055dc30587c43d1e389dc4f729eb38"
+    },
+    "korean_PP-OCRv5_mobile_rec": {
+      "trial": {
+        "lr": 0.0005,
+        "rank": 0
+      },
+      "checkpoint": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\finetune_83_patience2\\ppocrv5\\korean_PP-OCRv5_mobile_rec\\trial_2\\best.pt",
+      "checkpoint_hash": "0d99f5ab75ba298f268ec2afb7f3f68c5bacfb843f082bdfb4c296eabc0b64fa",
+      "score": {
+        "macro_accuracy": 0.1694915254237288,
+        "macro_cer": 0.6038034865293186,
+        "per_class": {
+          "Korean": {
+            "Regions": 177,
+            "Correct": 30,
+            "Character_Errors": 381,
+            "GT_Characters": 631,
+            "Word_Errors": 150,
+            "GT_Words": 177,
+            "Word_Accuracy": 0.1694915254237288,
+            "CER": 0.6038034865293186,
+            "WER": 0.847457627118644
+          }
+        }
+      },
+      "assets": "09f58b521fca5fc4d7f240172e2600dfb1c2a3214f9dbcd20fe7186c4415798b"
+    },
+    "latin_PP-OCRv5_mobile_rec": {
+      "trial": {
+        "lr": 0.0005,
+        "rank": 0
+      },
+      "checkpoint": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\finetune_83_patience2\\ppocrv5\\latin_PP-OCRv5_mobile_rec\\trial_2\\best.pt",
+      "checkpoint_hash": "adef08a843e29c5540710537d6081d1ee8b2d2ef3df9a1bf2a97df427f204824",
+      "score": {
+        "macro_accuracy": 0.0797680772454904,
+        "macro_cer": 0.9298079255209986,
+        "per_class": {
+          "Latin": {
+            "Regions": 2078,
+            "Correct": 298,
+            "Character_Errors": 8037,
+            "GT_Characters": 11284,
+            "Word_Errors": 1780,
+            "GT_Words": 2078,
+            "Word_Accuracy": 0.14340712223291627,
+            "CER": 0.7122474299893655,
+            "WER": 0.8565928777670837
+          },
+          "Symbols": {
+            "Regions": 62,
+            "Correct": 1,
+            "Character_Errors": 109,
+            "GT_Characters": 95,
+            "Word_Errors": 61,
+            "GT_Words": 62,
+            "Word_Accuracy": 0.016129032258064516,
+            "CER": 1.1473684210526316,
+            "WER": 0.9838709677419355
+          }
+        }
+      },
+      "assets": "d4c9636bae2b7c252abcf1b7b10cefe0e63d393ef2828a077bde2b8f198b7163"
+    }
+  },
+  "data_signature": "4328b8423d2987ed9a6f49e622a420e73034937e0a5ccc37e7c1e96e7ca6feef"
+}

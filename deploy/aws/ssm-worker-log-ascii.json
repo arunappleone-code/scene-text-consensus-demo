@@ -1,0 +1,5 @@
+{
+  "commands": [
+    "tail -n 160 /opt/scenetext/runtime/jobs/d9bed9316d14b06a7220941f652e0198/worker.log | LC_ALL=C tr -cd '\\11\\12\\15\\40-\\176'"
+  ]
+}

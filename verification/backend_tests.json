@@ -1,0 +1,8 @@
+{
+  "pixel_vote_nested_masks": "passed: actual embedded geometry; overlapping boxes from one model count once",
+  "ocr_interruption_cache": "passed: completed crop reused after injected exception",
+  "api_tests": "passed: auth, bad image, upload/status, public and private artifact boundary, completed-job resume",
+  "api_gpu_work": "stubbed in HTTP unit check; separate actual inference tests are recorded independently",
+  "environments": "API tests in existing API environment; geometry/cache in existing numpy/Pillow worker environment",
+  "initial_test_attempt": "Combined suite could not run in torch environment because FastAPI is isolated. Re-run in the correct environment groups passed all three tests."
+}

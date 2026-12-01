@@ -1,0 +1,8 @@
+{
+  "commands": [
+    "tail -n 20 /var/log/scenetext-bootstrap.log",
+    "systemctl is-active scenetext.service || true",
+    "test -f /opt/scenetext/runtime/jobs/BOOTSTRAP_COMPLETE && echo BOOTSTRAP_COMPLETE || true",
+    "curl -sS --max-time 5 http://127.0.0.1:8000/health || true"
+  ]
+}

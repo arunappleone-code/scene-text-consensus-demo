@@ -1,0 +1,6 @@
+{
+  "commands": [
+    "grep -E 'detector_python|ppocrv5|qwen25|default_engine' /opt/scenetext/config/backend.json",
+    "SCENE_TEXT_CONFIG=/opt/scenetext/config/backend.json /opt/scenetext/environments/runtimes/api/bin/python -c 'import os,json; p=json.load(open(os.environ[\"SCENE_TEXT_CONFIG\"])); print(repr(p[\"detector_python\"])); print(type(p[\"detector_python\"]).__name__)'"
+  ]
+}

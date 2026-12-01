@@ -1,0 +1,97 @@
+{
+  "selected": {
+    "paddle_vl16": {
+      "trial": {
+        "lr": 5e-05,
+        "rank": 16
+      },
+      "checkpoint": "C:\\Users\\HPCLAB\\YOLO_Standalone_Results\\train_epochs_025_seed_42_v8m_v9c_v10n_v11n\\OCR_Consensus_Results\\finetune_83_patience2\\paddle_vl16\\trials\\trial_3\\best.pt",
+      "checkpoint_hash": "badca54237b1b9070f70a6973d6a873f5501e86d78f94a0f69ded49958bdea06",
+      "score": {
+        "macro_accuracy": 0.7827202251932593,
+        "macro_cer": 0.16361936802434038,
+        "per_class": {
+          "Arabic": {
+            "Regions": 255,
+            "Correct": 182,
+            "Character_Errors": 129,
+            "GT_Characters": 1237,
+            "Word_Errors": 73,
+            "GT_Words": 255,
+            "Word_Accuracy": 0.7137254901960784,
+            "CER": 0.10428455941794665,
+            "WER": 0.28627450980392155
+          },
+          "Latin": {
+            "Regions": 2078,
+            "Correct": 1859,
+            "Character_Errors": 376,
+            "GT_Characters": 11284,
+            "Word_Errors": 221,
+            "GT_Words": 2078,
+            "Word_Accuracy": 0.8946102021174206,
+            "CER": 0.03332151719248493,
+            "WER": 0.10635226179018287
+          },
+          "Symbols": {
+            "Regions": 62,
+            "Correct": 48,
+            "Character_Errors": 62,
+            "GT_Characters": 95,
+            "Word_Errors": 14,
+            "GT_Words": 62,
+            "Word_Accuracy": 0.7741935483870968,
+            "CER": 0.6526315789473685,
+            "WER": 0.22580645161290322
+          },
+          "Chinese": {
+            "Regions": 178,
+            "Correct": 157,
+            "Character_Errors": 46,
+            "GT_Characters": 1190,
+            "Word_Errors": 22,
+            "GT_Words": 178,
+            "Word_Accuracy": 0.8820224719101124,
+            "CER": 0.03865546218487395,
+            "WER": 0.12359550561797752
+          },
+          "Japanese": {
+            "Regions": 170,
+            "Correct": 122,
+            "Character_Errors": 95,
+            "GT_Characters": 883,
+            "Word_Errors": 48,
+            "GT_Words": 170,
+            "Word_Accuracy": 0.7176470588235294,
+            "CER": 0.10758776896942242,
+            "WER": 0.2823529411764706
+          },
+          "Korean": {
+            "Regions": 177,
+            "Correct": 140,
+            "Character_Errors": 48,
+            "GT_Characters": 631,
+            "Word_Errors": 37,
+            "GT_Words": 177,
+            "Word_Accuracy": 0.7909604519774012,
+            "CER": 0.07606973058637084,
+            "WER": 0.20903954802259886
+          },
+          "Bangla": {
+            "Regions": 153,
+            "Correct": 108,
+            "Character_Errors": 113,
+            "GT_Characters": 851,
+            "Word_Errors": 46,
+            "GT_Words": 154,
+            "Word_Accuracy": 0.7058823529411765,
+            "CER": 0.13278495887191538,
+            "WER": 0.2987012987012987
+          }
+        }
+      },
+      "assets": "7213c58b137038dcac7236d9fa4ec4ca4843741e547db6da7099ae2c67f772ed"
+    }
+  },
+  "data_signature": "4328b8423d2987ed9a6f49e622a420e73034937e0a5ccc37e7c1e96e7ca6feef"
+}

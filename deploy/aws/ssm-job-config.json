@@ -1,0 +1,5 @@
+{
+  "commands": [
+    "grep -E 'detector_python|ppocrv5|qwen25|engine|version' /opt/scenetext/runtime/jobs/2ecc2683efd6c7e850ede5052ef845a7/config.json"
+  ]
+}

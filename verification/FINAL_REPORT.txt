@@ -1,0 +1,11 @@
+COMPLETE RESEARCH BACKEND BUNDLE
+
+Assets: 2,625 required files independently SHA-256 verified. No missing or mismatched assets or shards.
+Four trained ICDAR YOLO checkpoints: actual detection and C1-C4 generation passed.
+Five OCR engines, including every PP reader, both baseline and fine-tuned: 16/16 actual offline crop checks passed.
+Actual API upload, four detectors, C1-C4, fine-tuned Qwen recognition, text/image outputs and downloadable ZIP: passed.
+Pixel voting, OCR interruption recovery and API boundary regression checks: passed.
+
+These are functionality checks on synthetic images, not an accuracy benchmark. Worker environments were the existing source-PC interpreters. Install compatible separate environments on a new computer; their snapshots and setup instructions are included. All model assets are local to this bundle, with original base/checkpoint hashes preserved. No training or optimizer resumption was performed.
+
+For this source PC run Start_On_Source_PC.ps1. For a new system follow docs/SETUP_WINDOWS.md and Start_Backend.ps1. Edit config/backend.json for API origins and worker interpreters. No production server or cloud deployment was started.

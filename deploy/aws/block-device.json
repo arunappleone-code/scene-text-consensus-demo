@@ -1,0 +1,13 @@
+[
+  {
+    "DeviceName": "/dev/xvda",
+    "Ebs": {
+      "VolumeSize": 100,
+      "VolumeType": "gp3",
+      "Iops": 3000,
+      "Throughput": 125,
+      "DeleteOnTermination": true,
+      "Encrypted": true
+    }
+  }
+]

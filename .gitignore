@@ -1,0 +1,63 @@
+# Local runtime data and secrets
+runtime/
+*.access_token
+*.token
+config/backend.local.json
+config/config.source_pc.json
+.env
+.env.*
+!.env.example
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+environments/runtimes/
+*.partial
+
+# Large private model assets (restore from the private research bundle)
+models/yolo/models/
+models/ocr/ocr_base/
+models/ocr/ocr_finetuned/
+models/ocr/paddle_assets/
+models/ocr/runtime/
+models/ocr/verification/
+models/ocr/*.zip
+models/ocr/*.pt
+models/ocr/*.pth
+models/ocr/*.pdparams
+models/ocr/*.safetensors
+models/ocr/*.bin
+models/ocr/*.onnx
+
+# Generated results, archives and sample data
+verification/*
+!verification/*.json
+!verification/*.txt
+PACKAGE_MANIFEST.json
+examples/*/outputs/
+*.npy
+*.pt
+*.pth
+*.pdparams
+*.safetensors
+*.bin
+*.onnx
+*.zip
+*.7z
+*.rar
+image.png
+img_*.jpg
+*.webp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo

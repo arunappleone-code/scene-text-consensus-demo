@@ -1,0 +1,6 @@
+{
+  "commands": [
+    "TOKEN=$(cat /opt/scenetext/runtime/jobs/.access_token)",
+    "curl -sS --max-time 10 -H \"Authorization: Bearer $TOKEN\" http://127.0.0.1:8000/api/models"
+  ]
+}

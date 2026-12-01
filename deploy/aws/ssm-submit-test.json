@@ -1,0 +1,7 @@
+{
+  "commands": [
+    "TOKEN=$(cat /opt/scenetext/runtime/jobs/.access_token)",
+    "aws s3 cp s3://scenetext-backend-528847739730-ap-south-1/test/original.png /tmp/scenetext-test.png --only-show-errors",
+    "curl -sS -X POST -H \"Authorization: Bearer $TOKEN\" -H 'Content-Type: application/octet-stream' --data-binary @/tmp/scenetext-test.png 'http://127.0.0.1:8000/api/jobs?engine=ppocrv5&version=fine_tuned'"
+  ]
+}

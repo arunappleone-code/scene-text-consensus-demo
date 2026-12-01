@@ -1,0 +1,410 @@
+{
+  "C1": [
+    {
+      "consensus": "C1",
+      "index": 0,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.2258463002190023,
+        0.0
+      ],
+      "xyxy": [
+        359.44354248046875,
+        72.66141510009766,
+        414.1458740234375,
+        98.30204010009766
+      ],
+      "crop": "C1_crop_0.png",
+      "script": "Latin",
+      "text": "123",
+      "normalized_text": "123",
+      "status": "completed"
+    },
+    {
+      "consensus": "C1",
+      "index": 1,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3781203559485267,
+        0.0
+      ],
+      "xyxy": [
+        202.791748046875,
+        72.59213256835938,
+        268.4366149902344,
+        98.01493835449219
+      ],
+      "crop": "C1_crop_1.png",
+      "script": "Latin",
+      "text": "OCR",
+      "normalized_text": "OCR",
+      "status": "completed"
+    },
+    {
+      "consensus": "C1",
+      "index": 2,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3450655141405585,
+        0.0
+      ],
+      "xyxy": [
+        36.68804931640625,
+        72.47274780273438,
+        193.91815185546875,
+        98.8095703125
+      ],
+      "crop": "C1_crop_2.png",
+      "script": "Latin",
+      "text": "RESEARCH",
+      "normalized_text": "RESEARCH",
+      "status": "completed"
+    },
+    {
+      "consensus": "C1",
+      "index": 3,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1077724716355974,
+        0.0
+      ],
+      "xyxy": [
+        274.2215576171875,
+        72.45843505859375,
+        352.65960693359375,
+        98.01409912109375
+      ],
+      "crop": "C1_crop_3.png",
+      "script": "Latin",
+      "text": "TEST",
+      "normalized_text": "TEST",
+      "status": "completed"
+    }
+  ],
+  "C2": [
+    {
+      "consensus": "C2",
+      "index": 0,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.2258463002190023,
+        0.0
+      ],
+      "xyxy": [
+        359.44354248046875,
+        72.66141510009766,
+        414.1458740234375,
+        98.30204010009766
+      ],
+      "crop": "C2_crop_0.png",
+      "script": "Latin",
+      "text": "123",
+      "normalized_text": "123",
+      "status": "completed"
+    },
+    {
+      "consensus": "C2",
+      "index": 1,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3781203559485267,
+        0.0
+      ],
+      "xyxy": [
+        202.791748046875,
+        72.59213256835938,
+        268.4366149902344,
+        98.01493835449219
+      ],
+      "crop": "C2_crop_1.png",
+      "script": "Latin",
+      "text": "OCR",
+      "normalized_text": "OCR",
+      "status": "completed"
+    },
+    {
+      "consensus": "C2",
+      "index": 2,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3450655141405585,
+        0.0
+      ],
+      "xyxy": [
+        36.68804931640625,
+        72.47274780273438,
+        193.91815185546875,
+        98.8095703125
+      ],
+      "crop": "C2_crop_2.png",
+      "script": "Latin",
+      "text": "RESEARCH",
+      "normalized_text": "RESEARCH",
+      "status": "completed"
+    },
+    {
+      "consensus": "C2",
+      "index": 3,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1077724716355974,
+        0.0
+      ],
+      "xyxy": [
+        274.2215576171875,
+        72.45843505859375,
+        352.65960693359375,
+        98.01409912109375
+      ],
+      "crop": "C2_crop_3.png",
+      "script": "Latin",
+      "text": "TEST",
+      "normalized_text": "TEST",
+      "status": "completed"
+    }
+  ],
+  "C3": [
+    {
+      "consensus": "C3",
+      "index": 0,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.2258463002190023,
+        0.0
+      ],
+      "xyxy": [
+        359.44354248046875,
+        72.66141510009766,
+        414.1458740234375,
+        98.30204010009766
+      ],
+      "crop": "C3_crop_0.png",
+      "script": "Latin",
+      "text": "123",
+      "normalized_text": "123",
+      "status": "completed"
+    },
+    {
+      "consensus": "C3",
+      "index": 1,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3781203559485267,
+        0.0
+      ],
+      "xyxy": [
+        202.791748046875,
+        72.59213256835938,
+        268.4366149902344,
+        98.01493835449219
+      ],
+      "crop": "C3_crop_1.png",
+      "script": "Latin",
+      "text": "OCR",
+      "normalized_text": "OCR",
+      "status": "completed"
+    },
+    {
+      "consensus": "C3",
+      "index": 2,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3450655141405585,
+        0.0
+      ],
+      "xyxy": [
+        36.68804931640625,
+        72.47274780273438,
+        193.91815185546875,
+        98.8095703125
+      ],
+      "crop": "C3_crop_2.png",
+      "script": "Latin",
+      "text": "RESEARCH",
+      "normalized_text": "RESEARCH",
+      "status": "completed"
+    },
+    {
+      "consensus": "C3",
+      "index": 3,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1077724716355974,
+        0.0
+      ],
+      "xyxy": [
+        274.2215576171875,
+        72.45843505859375,
+        352.65960693359375,
+        98.01409912109375
+      ],
+      "crop": "C3_crop_3.png",
+      "script": "Latin",
+      "text": "TEST",
+      "normalized_text": "TEST",
+      "status": "completed"
+    }
+  ],
+  "C4": [
+    {
+      "consensus": "C4",
+      "index": 0,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.2258463002190023,
+        0.0
+      ],
+      "xyxy": [
+        359.44354248046875,
+        72.66141510009766,
+        414.1458740234375,
+        98.30204010009766
+      ],
+      "crop": "C4_crop_0.png",
+      "script": "Latin",
+      "text": "123",
+      "normalized_text": "123",
+      "status": "completed"
+    },
+    {
+      "consensus": "C4",
+      "index": 1,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3781203559485267,
+        0.0
+      ],
+      "xyxy": [
+        202.791748046875,
+        72.59213256835938,
+        268.4366149902344,
+        98.01493835449219
+      ],
+      "crop": "C4_crop_1.png",
+      "script": "Latin",
+      "text": "OCR",
+      "normalized_text": "OCR",
+      "status": "completed"
+    },
+    {
+      "consensus": "C4",
+      "index": 2,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.3450655141405585,
+        0.0
+      ],
+      "xyxy": [
+        36.68804931640625,
+        72.47274780273438,
+        193.91815185546875,
+        98.8095703125
+      ],
+      "crop": "C4_crop_2.png",
+      "script": "Latin",
+      "text": "RESEARCH",
+      "normalized_text": "RESEARCH",
+      "status": "completed"
+    },
+    {
+      "consensus": "C4",
+      "index": 3,
+      "class_id": 5,
+      "routing_scores": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        3.1077724716355974,
+        0.0
+      ],
+      "xyxy": [
+        274.2215576171875,
+        72.45843505859375,
+        352.65960693359375,
+        98.01409912109375
+      ],
+      "crop": "C4_crop_3.png",
+      "script": "Latin",
+      "text": "TEST",
+      "normalized_text": "TEST",
+      "status": "completed"
+    }
+  ]
+}

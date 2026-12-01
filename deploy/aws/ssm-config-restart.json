@@ -1,0 +1,8 @@
+{
+  "commands": [
+    "aws s3 cp s3://scenetext-backend-528847739730-ap-south-1/bundle/backend-linux.json /opt/scenetext/config/backend.json --only-show-errors",
+    "systemctl restart scenetext.service",
+    "sleep 3",
+    "curl -sS http://127.0.0.1:8000/health"
+  ]
+}

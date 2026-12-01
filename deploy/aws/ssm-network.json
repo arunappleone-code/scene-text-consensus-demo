@@ -1,0 +1,7 @@
+{
+  "commands": [
+    "ss -ltnp | grep 8000 || true",
+    "curl -sS --max-time 10 http://13.235.128.176:8000/health || true",
+    "curl -sS --max-time 10 http://172.31.46.105:8000/health || true"
+  ]
+}

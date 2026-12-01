@@ -1,0 +1,11 @@
+{
+  "assets_complete": true,
+  "full_hash_check": true,
+  "expected_assets": 2625,
+  "expected_logical_bytes": 15081976248,
+  "missing": [],
+  "changed": [],
+  "missing_shards": [],
+  "elapsed_seconds": 7.868059158325195,
+  "inference_note": "See separately executed inference tests; file integrity is not model load verification."
+}

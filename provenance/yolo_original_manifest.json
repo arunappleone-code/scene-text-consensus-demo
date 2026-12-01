@@ -1,0 +1,43 @@
+{
+  "purpose": "Initialize a new Au-mstr fine-tuning run from ICDAR-trained YOLO weights",
+  "source_classes": [
+    "Arabic",
+    "Bangla",
+    "Chinese",
+    "Japanese",
+    "Korean",
+    "Latin",
+    "Symbols"
+  ],
+  "source_training_epochs": 25,
+  "models": [
+    {
+      "key": "yolov8",
+      "variant": "yolov8m",
+      "file": "models/yolov8m_icdar_best.pt",
+      "sha256": "c2939576d1c8b2561cc76a17316d1c0d9ec1be27e4e9f32dbfc008870936db78",
+      "bytes": 52011410
+    },
+    {
+      "key": "yolov9",
+      "variant": "yolov9c",
+      "file": "models/yolov9c_icdar_best.pt",
+      "sha256": "4ef0638155c3b97eee76731f3de7985322ff12daece5fa9e62ba23d21ed0997d",
+      "bytes": 51578060
+    },
+    {
+      "key": "yolov10",
+      "variant": "yolov10n",
+      "file": "models/yolov10n_icdar_best.pt",
+      "sha256": "c4b9258cc99a9f050d80c0ada997e72907498d7848322212bd07132e544552db",
+      "bytes": 5731450
+    },
+    {
+      "key": "yolov11",
+      "variant": "yolo11n",
+      "file": "models/yolo11n_icdar_best.pt",
+      "sha256": "8a6c41ba2d98bd71a564576e02dd26d5b8327d147395360bf71a8baa3354e3d7",
+      "bytes": 5450522
+    }
+  ]
+}

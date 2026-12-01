@@ -1,0 +1,6 @@
+{
+  "commands": [
+    "curl -sS --max-time 10 http://13.205.54.241:8000/health",
+    "systemctl is-active scenetext.service"
+  ]
+}

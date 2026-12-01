@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "engine": "qwen25",
+  "version": "fine_tuned",
+  "real_http_controller_and_gpu_workers": true,
+  "models_loaded_from": "C:\\Users\\HPCLAB\\Documents\\Research_App_Backend_Bundle_20261112\\models",
+  "sample": "Synthetic 640x200 original-colour text image; not a dataset accuracy evaluation",
+  "consensus_pixels": {
+    "C1": 9713,
+    "C2": 9345,
+    "C3": 9084,
+    "C4": 8800
+  },
+  "recognized_regions": {
+    "C1": 4,
+    "C2": 4,
+    "C3": 4,
+    "C4": 4
+  },
+  "elapsed_seconds": 31.31016182899475,
+  "download_zip_integrity": "passed",
+  "private_config_in_zip": false
+}

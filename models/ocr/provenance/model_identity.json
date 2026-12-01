@@ -1,0 +1,33 @@
+{
+  "paddle_vl15": {
+    "model_id": "PaddlePaddle/PaddleOCR-VL-1.5",
+    "revision": "2a4195faa5e7914c12f2fc601d72c81caf8d2da5",
+    "source_manifest_files": 11
+  },
+  "paddle_vl16": {
+    "model_id": "PaddlePaddle/PaddleOCR-VL-1.6",
+    "revision": "c5630abae1d940eafe0697512a0325494b02ab42",
+    "source_manifest_files": 11
+  },
+  "qwen25": {
+    "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+    "source_manifest_files": 11
+  },
+  "surya": {
+    "model_id": "surya",
+    "revision": "2025_09_23",
+    "source_manifest_files": 13
+  },
+  "ppocrv5": {
+    "model_id": "PP-OCRv5 native CTC readers",
+    "source_revision": "dab3fe35379033fdcb2d0e9572fac0b36c9a9ebf",
+    "weights_and_vocab_provenance": "paddle_assets/download_manifest.json",
+    "branches": [
+      "arabic_PP-OCRv5_mobile_rec",
+      "PP-OCRv5_server_rec",
+      "korean_PP-OCRv5_mobile_rec",
+      "latin_PP-OCRv5_mobile_rec"
+    ]
+  }
+}
